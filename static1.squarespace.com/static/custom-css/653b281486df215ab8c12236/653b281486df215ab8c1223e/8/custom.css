@@ -1,0 +1,17 @@
+
+
+ _______  _______  _______  _______  __
+|       ||       ||       ||       ||  |
+|   _   ||   _   ||    _  ||  _____||  | 
+|  | |  ||  | |  ||   |_| || |_____ |  |
+|  |_|  ||  |_|  ||    ___||_____  ||__|
+|       ||       ||   |     _____| | __
+|_______||_______||___|    |_______||__| 
+
+
+Line  Statement
+---------------
+:1    body:not(.sqs-edit-mode) .sqs-site-container {
+:178      padding-top: calc((var(--utility-h) + 20px))
+
+ExecuteError INVALID_OPERATION2: Operation + cannot be applied to FUNCTION_CALL and DIMENSION

@@ -1,0 +1,4 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.grandnoirsalon.com	TRUE	/	FALSE	1999999999	crumb	BR4PkjzMwMs4NzhiYTcxNDQ5ZjQ3YWUyM2Y2NDdjOGMxZTliMzJl
+
